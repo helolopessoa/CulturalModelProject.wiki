@@ -1,7 +1,11 @@
 # A Culture Model Enhancement Project: First‐Person and Virtual Reality Gaming Simulation
 ## Descrição
 
-O "Culture Model Enhancement Project" foi trabalho de conclusão de curso para a Pontifícia Universidade Católica do Rio de Janeiro, defendido e aprovado em 05/01/2023 que consiste em uma experiência gamificada programada em Unity para hospedar um ambiente de testes de reações emocionais para personagens não-jogáveis de acordo ações do usuário/jogador. O trabalho propôs uma melhora em um modelo cultural que traz uma simulação emocional eficiente e verossímil influenciada por fatores culturais e de personalidade, baseado em modelos desenvolvidos no laboratório de inovação ICAD/VisionLab da PUC-Rio. A proposta inclui uma mudança nos modelos utilizando a adição de lógica fuzzy na resposta emocional. O projeto também inclui uma versão da experiência em VR.
+O "Culture Model Enhancement Project" foi trabalho de conclusão de curso para a Pontifícia Universidade Católica do Rio de Janeiro, defendido e aprovado em 05/01/2023 que consiste em uma experiência gamificada programada em Unity para hospedar um ambiente de testes de reações emocionais para personagens não-jogáveis de acordo ações do usuário/jogador. Este ambiente foi feito para fim de comparar e testar as respostas emocionais provenientes dos modelos de simulação emocional e cultural funcionando em conjunto, podendo assim ser utilizado futuramente para pesquisas de testes com usuários, assim como por graduandos das cadeiras de design, engenharia de computação e ciência da computação interessados em possivelmente continuar o projeto. 
+
+O trabalho propôs uma melhora em um modelo cultural que traz uma simulação emocional eficiente e verossímil influenciada por fatores culturais e de personalidade, baseado em modelos desenvolvidos no laboratório de inovação ICAD/VisionLab da PUC-Rio. A proposta inclui uma mudança nos modelos utilizando a adição de lógica fuzzy na resposta emocional. O projeto também inclui uma versão da experiência em VR.
+
+Até última atualização, este projeto ainda está sendo atualizado e irá crescer com adição de outras metodologias/tecnologias para serem defendidas como dissertação de mestrado - (2024).
 
 ## Visão de Projeto
 
