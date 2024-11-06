@@ -1,4 +1,4 @@
-# A Culture Model Enhancement Project: First-Person and Virtual Reality Gaming Simulation
+# The Culture Model Enhancement Project
 ## Descrição
 
 Trabalho de conclusão de curso para a Pontifícia Universidade Católica do Rio de Janeiro, defendido e aprovado em 05/01/2023.
