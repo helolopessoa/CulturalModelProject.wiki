@@ -1,8 +1,7 @@
 # A Culture Model Enhancement Project: First‐Person and Virtual Reality Gaming Simulation
 ## Descrição
 
-Trabalho de conclusão de curso para a Pontifícia Universidade Católica do Rio de Janeiro, defendido e aprovado em 05/01/2023.
-Este trabalho propõe uma melhora em um modelo cultural que traz uma simulação emocional eficiente e verossímil influenciada por fatores culturais e de personalidade, baseado em modelos desenvolvidos no laboratório de inovação ICAD/VisionLab da PUC-Rio. A proposta inclui uma mudança nos modelos utilizando a adição de lógica fuzzy na resposta emocional. O projeto também inclui uma versão da experiência em VR.
+O "Culture Model Enhancement Project" foi trabalho de conclusão de curso para a Pontifícia Universidade Católica do Rio de Janeiro, defendido e aprovado em 05/01/2023 que consiste em uma experiência gamificada programada em Unity para hospedar um ambiente de testes de reações emocionais para personagens não-jogáveis de acordo ações do usuário/jogador. O trabalho propôs uma melhora em um modelo cultural que traz uma simulação emocional eficiente e verossímil influenciada por fatores culturais e de personalidade, baseado em modelos desenvolvidos no laboratório de inovação ICAD/VisionLab da PUC-Rio. A proposta inclui uma mudança nos modelos utilizando a adição de lógica fuzzy na resposta emocional. O projeto também inclui uma versão da experiência em VR.
 
 ## Visão de Projeto
 
