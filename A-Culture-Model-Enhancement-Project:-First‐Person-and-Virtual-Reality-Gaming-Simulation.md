@@ -2,7 +2,7 @@
 ## Descrição
 
 Trabalho de conclusão de curso para a Pontifícia Universidade Católica do Rio de Janeiro, defendido e aprovado em 05/01/2023.
-
+Este trabalho propõe uma melhora em um modelo cultural que traz uma simulação emocional eficiente e verossímil influenciada por fatores culturais e de personalidade, baseado em modelos desenvolvidos no laboratório de inovação ICAD/VisionLab da PUC-Rio. A proposta inclui uma mudança nos modelos utilizando a adição de lógica fuzzy na resposta emocional. O projeto também inclui uma versão da experiência em VR.
 
 ## Visão de Projeto
 
