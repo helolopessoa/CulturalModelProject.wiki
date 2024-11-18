@@ -1,13 +1,20 @@
 # A Culture Model Enhancement Project: First‐Person and Virtual Reality Gaming Simulation
 ## Descrição
 
-O "Culture Model Enhancement Project" foi trabalho de conclusão de curso para a Pontifícia Universidade Católica do Rio de Janeiro, defendido e aprovado em 05/01/2023 que consiste em uma experiência gamificada programada em Unity para hospedar um ambiente de testes de reações emocionais para personagens não-jogáveis de acordo ações do usuário/jogador. Este ambiente foi feito para fim de comparar e testar as respostas emocionais provenientes dos modelos de simulação emocional e cultural funcionando em conjunto, podendo assim ser utilizado futuramente para pesquisas de testes com usuários, assim como por graduandos das cadeiras de design, engenharia de computação e ciência da computação interessados em possivelmente continuar o projeto. 
+O "Culture Model Enhancement Project" foi trabalho de conclusão de curso para a Pontifícia Universidade Católica do Rio de Janeiro, defendido e aprovado em 05/01/2023, orientado pelo professor Bruno Feijó. O projeto consiste em uma experiência gamificada programada em ambiente Unity (C#) para hospedar um ambiente de testes de reações emocionais para personagens não-jogáveis de acordo ações do usuário/jogador. 
+
+Este ambiente foi feito para fim de comparar e testar as respostas emocionais provenientes dos modelos de simulação emocional e cultural funcionando em conjunto, podendo assim ser utilizado futuramente para pesquisas de testes com usuários, assim como por graduandos das cadeiras de design, engenharia de computação e ciência da computação interessados em possivelmente continuar o projeto.
+
+
+A criação de lógica e código do modelo cultural sem a adição de Lógica Fuzzy foi publicado na SBGames 2020 pelo Dr. Luiz Fernando Bicalho, o paper pode ser lido em: https://www.sbgames.org/proceedings2020/ComputacaoFull/210071.pdf.
+
+A criação de lógica e código do modelo emocional foi publicado na SBGames 2017 pelo professor Augusto Baffa, o paper pode ser lido em: https://www.sbgames.org/sbgames2017/papers/ComputacaoFull/175357.pdf.
 
 O trabalho propôs uma melhora em um modelo cultural que traz uma simulação emocional eficiente e verossímil influenciada por fatores culturais e de personalidade, baseado em modelos desenvolvidos no laboratório de inovação ICAD/VisionLab da PUC-Rio como prova parcial de conceito. A proposta inclui uma mudança nos modelos utilizando a adição de lógica fuzzy na resposta emocional. O projeto também inclui uma versão da experiência em VR.
 
 Até última atualização, este projeto ainda está sendo atualizado e irá crescer com adição de outras metodologias/tecnologias para serem defendidas como dissertação de mestrado - (2024).
 
-## Visão de Projeto
+## Visão de Projeto> > 
 
 Esta seção deve conter no mínimo 4 cenários (2 de cada tipo indicado), cuja função é orientar não apenas o projeto do software, mas também o seu uso e eventual evolução. No caso de projeto, os cenários expressam a INTENÇÃO DO CRIADOR, funcionando como uma bússola para manter ou corrigir rumos. Os cenários podem ser continuamente revisados, a fim de que ao final do projeto estejam em plena sintonia com o que o programa é, faz e não faz. No caso de uso, os cenários orientam a INTERPRETAÇÃO DO USUÁRIO ao interagir com o programa, permitindo que possa julgar se está fazendo um uso esperado ou inesperado do programa, o que ajuda muito a decidir o que fazer em casos de eventuais erros de interação ou execução. Finalmente, no caso de evolução do programa, os cenários ORIENTAM PROGRAMADORES COLABORADORES a como, quando e se reutilizar e modificar o programa para novas finalidades ou condições.
 
