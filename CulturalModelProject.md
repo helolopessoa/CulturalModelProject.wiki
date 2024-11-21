@@ -39,6 +39,31 @@ Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relev
 Descrição ou modelo funcional do software
 Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
 
-## READ ME
-`python3 main.py`
+## Manual de instruções
+{ 
+  Guia de Instruções:
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  Para [Tarefa A: por exemplo, no cenário usado, BUSCAR VÍDEO] faça:
+  Passo 1: ...
+  Passo 2: ...
+  ...
+  Passo N: ...
+
+  >>> Se houver diferentes maneiras de realizar a Tarefa A, descreva cada uma delas.
+  >>> E se em certos contextos, uma alternativa for melhor que outra, informe e explique.
+
+  Exceções ou potenciais problemas:
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  Se [Condição Prevista C1: por exemplo, o vídeo for encontrado mas o link está 'quebrado']
+     {
+     Então faça: [Passo 1, Passo 2, ..., Passo N] 
+     ou
+     É porque: [explique o problema, se não há uma sugestão para solucionar] 
+     } 
+  
+  Se [Condição Prevista C2: ... 
+  ...
+  Se [Condição Prevista CN: ...      
+}
+
 
