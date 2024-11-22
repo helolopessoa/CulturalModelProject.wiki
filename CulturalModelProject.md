@@ -14,7 +14,7 @@ O trabalho propôs uma melhora em um modelo cultural que traz uma simulação em
 
 Até última atualização, este projeto ainda está sendo atualizado e irá crescer com adição de outras metodologias/tecnologias para serem defendidas como dissertação de mestrado - (2024).
 
-## Visão de Projeto> > 
+## Cenários de Projeto 
 ### Cenário Positivo 1
 O usuário se encontra querendo comparar respostas emocionais entre dois personagens de mesma cultura e personalidade diferente. Este então, anda pelo mapa do game Future Falls para interagir com NPCs de mesma cultura e personalidade diferente. O jogador, dentre as possíveis interações presentes no jogo, opta por dar um item aos NPCs, e observa no HUD a saída emocional.
 ### Cenário Positivo 2
@@ -26,10 +26,8 @@ O usuário se encontra querendo comparar respostas emocionais entre dois persona
 ## Documentação técnica do projeto
 Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
 
-* Especificação de requisitos funcionais e não-funcionais do software
-* Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relevante do software
-* Descrição ou modelo funcional do software
-* Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
+## Modelo funcional do software
+O software foi programado utilizando a lógica de um Game Manager central, com os cenários 3D e VR dividos em dois mapas diferentes no framework da Unity. Como mencionado anteriormente, ele foi programado em linguagem C#, exceto pela Lógica Fuzzy, que utiliza de uma API REST para fazer requisições à uma lib de fuzzy em python.
 
 ## Manual de instruções
 `{ `
