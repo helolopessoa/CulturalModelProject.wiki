@@ -15,26 +15,18 @@ O trabalho propôs uma melhora em um modelo cultural que traz uma simulação em
 Até última atualização, este projeto ainda está sendo atualizado e irá crescer com adição de outras metodologias/tecnologias para serem defendidas como dissertação de mestrado - (2024).
 
 ## Visão de Projeto> > 
-
-Esta seção deve conter no mínimo 4 cenários (2 de cada tipo indicado), cuja função é orientar não apenas o projeto do software, mas também o seu uso e eventual evolução. No caso de projeto, os cenários expressam a INTENÇÃO DO CRIADOR, funcionando como uma bússola para manter ou corrigir rumos. Os cenários podem ser continuamente revisados, a fim de que ao final do projeto estejam em plena sintonia com o que o programa é, faz e não faz. No caso de uso, os cenários orientam a INTERPRETAÇÃO DO USUÁRIO ao interagir com o programa, permitindo que possa julgar se está fazendo um uso esperado ou inesperado do programa, o que ajuda muito a decidir o que fazer em casos de eventuais erros de interação ou execução. Finalmente, no caso de evolução do programa, os cenários ORIENTAM PROGRAMADORES COLABORADORES a como, quando e se reutilizar e modificar o programa para novas finalidades ou condições.
-
-Onde aprender sobre o que são cenários, para que servem, com que se parecem, e mais:
-[Artigo de John Carroll (1999)](https://www.sciencedirect.com/science/article/pii/S0953543800000230#FIG2).
-
-O objetivo desta parte do relatório é levar vocês a pensarem sobre a experiência **do outro** com o programa de vocês. Este exercício é muito simples e extremamente benéfico para o resultado final do programa. Aproveitem a oportunidade.
 ### Cenário Positivo 1
-[Esta é uma tradução do Cenário do Artigo de John Carroll:] Harry está interessado em problemas com pontes; quando criança, ele viu uma pequena ponte desabar quando seus apoios foram minados após uma forte chuva. Ele abre o estudo de caso da Ponte Tacoma Narrows e pede para ver o filme de quando ela desmoronou. Ele fica chocado ao ver a ponte primeiro balançar, depois ondular e, por fim, se desprender. Ele rapidamente reproduz o filme e, em seguida, abre o módulo do curso associado a movimento harmônico. Ele navega pelo material do curso (sem fazer os exercícios), salva o trecho do filme em seu caderno com uma anotação em áudio e, em seguida, faz uma consulta em linguagem natural para encontrar referências a outras manifestações físicas do movimento harmônico. Aí, ele passa para um estudo de caso envolvendo flautas e pícolos
-
+O usuário se encontra querendo comparar respostas emocionais entre dois personagens de mesma cultura e personalidade diferente. Este então, anda pelo mapa do game Future Falls para interagir com NPCs de mesma cultura e personalidade diferente. O jogador, dentre as possíveis interações presentes no jogo, opta por dar um item aos NPCs, e observa no HUD a saída emocional.
 ### Cenário Positivo 2
+O usuário se encontra querendo comparar respostas emocionais em um mesmo NPC para duas . Este então, anda pelo mapa do game Future Falls para interagir com NPCs de mesma cultura e personalidade diferente. O jogador, dentre as possíveis interações presentes no jogo, opta por dar um item aos NPCs, e observa no HUD a saída emocional.
 ### Cenário Negativo 1
-
- (i.e. cenário que expõe uma limitação conhecida e esperada do programa)
-[Vou usar aqui uma variante do cenário de Carroll para ilustrar o que é um cenário negativo:] Harry está interessado em problemas com pontes; quando criança, ele viu uma pequena ponte desabar quando seus apoios foram minados após uma forte chuva. Ele abre o estudo de caso da Ponte Tacoma Narrows e pede para ver o filme de quando ela desmoronou. Porém, ao invés de aparecer um vídeo do acidente com aquela ponte, aparece uma tela com uma mensagem do reprodutor. Ele não entende muito bem a mensagem, mas parece que há uma configuração especial que ele tem que fazer no browser dele para que o vídeo seja reproduzido. Ele tenta fazer o que é indicado, mas não tem resultado positivo. Desanimado, ele desiste de ver aquele vídeo e procura outro exemplo para seu estudo sobre movimento harmônico.
+O usuário se encontra querendo comparar respostas emocionais entre dois personagens de cultura e personalidade igual. Este então, anda pelo mapa do game Future Falls para interagir com NPCs com estas características. O jogador, porém, nota que não há informação visual nem feedback sobre o tipo de personalidade do NPC.
 ### Cenário Negativo 2
+O usuário se encontra querendo comparar respostas emocionais entre dois personagens de cultura e personalidade diferente para anotar os valores em sua pesquisa. Este então, anda pelo mapa do game Future Falls para interagir com NPCs com estas características. O jogador, dentre as possíveis interações presentes no jogo, opta por dar um item aos NPCs, e observa no HUD a saída emocional. Porém, ele nota que não há informação dos valores numéricos presentes no HUD de informações dos NPCs, nem sobre sua personalidade e nem sobre sua cultura.
 ## Documentação técnica do projeto
 Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
 
-* Especificação de requisitos funcionais e não-funcionais do sotware
+* Especificação de requisitos funcionais e não-funcionais do software
 * Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relevante do software
 * Descrição ou modelo funcional do software
 * Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
