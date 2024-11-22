@@ -15,6 +15,7 @@ O trabalho propôs uma melhora em um modelo cultural que traz uma simulação em
 Até última atualização, este projeto ainda está sendo atualizado e irá crescer com adição de outras metodologias/tecnologias para serem defendidas como dissertação de mestrado - (2024).
 
 ## Cenários de Projeto 
+Abaixo se encontram quatro exemplos de possíveis cenários do projeto.
 ### Cenário Positivo 1
 O usuário se encontra querendo comparar respostas emocionais entre dois personagens de mesma cultura e personalidade diferente. Este então, anda pelo mapa do game Future Falls para interagir com NPCs de mesma cultura e personalidade diferente. O jogador, dentre as possíveis interações presentes no jogo, opta por dar um item aos NPCs, e observa no HUD a saída emocional.
 ### Cenário Positivo 2
@@ -24,36 +25,9 @@ O usuário se encontra querendo comparar respostas emocionais entre dois persona
 ### Cenário Negativo 2
 O usuário se encontra querendo comparar respostas emocionais entre dois personagens de cultura e personalidade diferente para anotar os valores em sua pesquisa. Este então, anda pelo mapa do game Future Falls para interagir com NPCs com estas características. O jogador, dentre as possíveis interações presentes no jogo, opta por dar um item aos NPCs, e observa no HUD a saída emocional. Porém, ele nota que não há informação dos valores numéricos presentes no HUD de informações dos NPCs, nem sobre sua personalidade e nem sobre sua cultura.
 ## Documentação técnica do projeto
-Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
 
-## Modelo funcional do software
+## Modelo do software
 O software foi programado utilizando a lógica de um Game Manager central, com os cenários 3D e VR dividos em dois mapas diferentes no framework da Unity. Como mencionado anteriormente, ele foi programado em linguagem C#, exceto pela Lógica Fuzzy, que utiliza de uma API REST para fazer requisições à uma lib de fuzzy em python.
 
 ## Manual de instruções
-`{ `
-  `Guia de Instruções:`
-  `%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%`
-  `Para [Tarefa A: por exemplo, no cenário usado, BUSCAR VÍDEO] faça:`
-  `Passo 1: ...`
-  `Passo 2: ...`
-  `...`
-  `Passo N: ...`
-
-  `>>> Se houver diferentes maneiras de realizar a Tarefa A, descreva cada uma delas.`
-  `>>> E se em certos contextos, uma alternativa for melhor que outra, informe e explique.`
-
-  `Exceções ou potenciais problemas:`
-  `%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%`
-  `Se [Condição Prevista C1: por exemplo, o vídeo for encontrado mas o link está 'quebrado']`
-     `{`
-     `Então faça: [Passo 1, Passo 2, ..., Passo N] `
-     `ou`
-     `É porque: [explique o problema, se não há uma sugestão para solucionar] `
-     `} `
-  
-  `Se [Condição Prevista C2: ... `
-  `...`
-  `Se [Condição Prevista CN: ...      `
-`}`
-
 
