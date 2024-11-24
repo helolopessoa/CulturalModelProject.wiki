@@ -31,4 +31,14 @@ O usuário se encontra querendo comparar respostas emocionais entre dois persona
 O software foi programado utilizando a lógica de um Game Manager central, com os cenários 3D e VR dividos em dois mapas diferentes no framework da Unity. Como mencionado anteriormente, ele foi programado em linguagem C#, exceto pela Lógica Fuzzy, que utiliza de uma API REST para fazer requisições à uma lib de fuzzy em python.
 
 ## Manual de instruções
+> Possíveis ações dentro do jogo Future Falls:
+>> Movimentação: TECLAS WASD
+>> Falar rudemente: TECLA R
+>> Falar educadamente: TECLA P
+>> Roubar item: TECLA F
+>> Roubar dinheiro: TECLA H
+>> Dar dinheiro: TECLA G
+>> Dar item: TECLA O 
+>> Ataque: MIRAR E CLICAR 
+
 
