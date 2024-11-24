@@ -32,9 +32,7 @@ O software foi programado utilizando a lógica de um Game Manager central, com o
 
 ## Manual de instruções
 Possíveis ações dentro do jogo Future Falls:
-> Movimentação: TECLAS WASD 
-***
-
+> Movimentação: TECLAS WASD \n
 > Falar rudemente: TECLA R
 > Falar educadamente: TECLA P
 > Roubar item: TECLA F
