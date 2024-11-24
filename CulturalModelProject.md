@@ -26,7 +26,7 @@ O usuário se encontra querendo comparar respostas emocionais entre dois persona
 O usuário se encontra querendo comparar respostas emocionais entre dois personagens de cultura e personalidade diferente para anotar os valores em sua pesquisa. Este então, anda pelo mapa do game Future Falls para interagir com NPCs com estas características. O jogador, dentre as possíveis interações presentes no jogo, opta por dar um item aos NPCs, e observa no HUD a saída emocional. Porém, ele nota que não há informação dos valores numéricos presentes no HUD de informações dos NPCs, nem sobre sua personalidade e nem sobre sua cultura.
 ## Documentação técnica do projeto
 
-## Modelo do software
+### Modelo do software
 
 O software foi programado utilizando a lógica de um Game Manager central, com os cenários 3D e VR dividos em dois mapas diferentes no framework da Unity. Como mencionado anteriormente, ele foi programado em linguagem C#, exceto pela Lógica Fuzzy, que utiliza de uma API REST para fazer requisições à uma lib de fuzzy em python.
 
