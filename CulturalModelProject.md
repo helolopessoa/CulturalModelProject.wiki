@@ -27,6 +27,7 @@ O usuário se encontra querendo comparar respostas emocionais entre dois persona
 ## Documentação técnica do projeto
 
 ## Modelo do software
+
 O software foi programado utilizando a lógica de um Game Manager central, com os cenários 3D e VR dividos em dois mapas diferentes no framework da Unity. Como mencionado anteriormente, ele foi programado em linguagem C#, exceto pela Lógica Fuzzy, que utiliza de uma API REST para fazer requisições à uma lib de fuzzy em python.
 
 ## Manual de instruções
