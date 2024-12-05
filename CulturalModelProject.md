@@ -30,6 +30,19 @@ O usuário se encontra querendo comparar respostas emocionais entre dois persona
 
 O software foi programado utilizando a lógica de um Game Manager central, com os cenários 3D e VR dividos em dois mapas diferentes no framework da Unity. Como mencionado anteriormente, ele foi programado em linguagem C#, exceto pela Lógica Fuzzy, que utiliza de uma API REST para fazer requisições à uma lib de fuzzy em python.
 
+Fo utilizado o Flask, uma ferramenta desenvolvida para construir chamadas de API de forma simplificada. Criamos uma build em localhost para permitir trocas entre o Unity e a lógica do Scikit-Fuzzy, a lib de fuzzy em python. A emoção atual é enviada por meio de métodos POST para a API, que retorna o nome da emoção resultante como uma string através do método getter.
+
+A primeira cena apresentada no jogo é a cena do Menu Principal, que permite ao jogador decidir qual experiência deseja jogar. As classes no código são nomeadas por suas próprias características, como Personalidade e Cultura, contêm os dicionários responsáveis pela definição de cada característica, como os fatores culturais e o modelo OCEAN.
+
+A classe Emotion, no entanto, não é responsável por armazenar o dicionário de todas as emoções, mas sim por realizar os cálculos respectivos, como Emoção Atual, Nova Emoção e Emoção do Evento. Por isso, é a classe que chama a API Fuzzy. O dicionário para todas as emoções e suas ações relativas estão em AllEmotions.cs e ActionEmotion.cs. Todo o processamento relacionado às ações recebidas é feito na classe NPC. A classe ActionHUD cuida dos aspectos visuais e das possíveis ações de entrada. O modelo para a versão VR do jogo funciona da mesma forma que o modelo 3D, diferindo apenas na entrada das ações.
+
+Abaixo, segue a modelagem do código para as partes em VR e 3D:
+###Modelagem modo de jogo 3D###
+![3DProjectModelling](https://github.com/user-attachments/assets/2a7f4be9-b736-48dd-aefb-f1bd34395f23)
+###Modelagem modo de jogo VR###
+![VRProjectModel](https://github.com/user-attachments/assets/9a3ccd9d-9ffe-4708-86de-b38e84d8262f)
+
+
 ## Manual de instruções
 Possíveis ações dentro do jogo Future Falls:
 > Movimentação: TECLAS WASD
