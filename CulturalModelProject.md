@@ -37,9 +37,10 @@ A primeira cena apresentada no jogo é a cena do Menu Principal, que permite ao 
 A classe Emotion, no entanto, não é responsável por armazenar o dicionário de todas as emoções, mas sim por realizar os cálculos respectivos, como Emoção Atual, Nova Emoção e Emoção do Evento. Por isso, é a classe que chama a API Fuzzy. O dicionário para todas as emoções e suas ações relativas estão em AllEmotions.cs e ActionEmotion.cs. Todo o processamento relacionado às ações recebidas é feito na classe NPC. A classe ActionHUD cuida dos aspectos visuais e das possíveis ações de entrada. O modelo para a versão VR do jogo funciona da mesma forma que o modelo 3D, diferindo apenas na entrada das ações.
 
 Abaixo, segue a modelagem do código para as partes em VR e 3D:
-###Modelagem modo de jogo 3D###
+
+###Modelagem modo de jogo 3D
 ![3DProjectModelling](https://github.com/user-attachments/assets/2a7f4be9-b736-48dd-aefb-f1bd34395f23)
-###Modelagem modo de jogo VR###
+###Modelagem modo de jogo VR
 ![VRProjectModel](https://github.com/user-attachments/assets/9a3ccd9d-9ffe-4708-86de-b38e84d8262f)
 
 
